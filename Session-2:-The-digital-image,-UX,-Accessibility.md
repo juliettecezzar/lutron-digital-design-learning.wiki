@@ -28,6 +28,7 @@ Lecture:
     * Type in or on images, what scale has to do with this
 
 
+
 ## UX
 ### What is user experience
 _Objective: Understand how user experience informs web and print design_
@@ -52,6 +53,7 @@ Lecture:
     * Which users you want to reach
 
     * Why edge cases matter to the design process
+
 
 
 ## Accessibility (fixed to fluid)
