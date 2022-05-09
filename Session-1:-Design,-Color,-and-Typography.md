@@ -32,6 +32,8 @@ Lecture:
 ### A new world of color
 _Objective: Understand how color is thought about and handled differently in digital design_
 
+Lecture:
+
 * Why we pick certain colors
 
     * Color is relative "There is no such thing as color, only the interaction of color" (Albers)
@@ -60,6 +62,8 @@ _Objective: Understand how color is thought about and handled differently in dig
 ## Typography (fixed to fluid)
 ### Why the form of type matters, why spacing matters
 _Objective: Understand how much typography matters in context, what you can and can't control in digital design_
+
+Lecture:
 
 * Why typography matters more than anything else, why are we spending so much time on it
 
