@@ -1,5 +1,30 @@
 ## Color
 ### Color models, specifying color for mobile/web
+Objective: Practice basic design principles for color and composition
+
+Lecture:
+
+Why we pick certain colors
+
+Color is relative
+
+Albers: "There is no such thing as color, only the interaction of color"
+
+Understanding color relationships
+Color identification, transparency
+The associative nature of color
+Color models
+
+CMYK, RGB, HEX, HSB/HSL
+
+Color in CSS, Sketch, Figma
+
+Color process
+
+Choosing primary, secondary, tertiary colors
+Black and white
+Accessibility is good for everyone
+
 ## Typography (fixed to fluid)
 ### Why the form of type matters, why spacing matters
 ## Designing across web and mobile
