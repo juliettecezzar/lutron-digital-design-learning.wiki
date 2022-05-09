@@ -1,5 +1,5 @@
-### Color
-Color models, specifying color for mobile/web
+## Color
+### Color models, specifying color for mobile/web
 ### Typography (fixed to fluid)
 Why the form of type matters, why spacing matters
 ### Designing across web and mobile
