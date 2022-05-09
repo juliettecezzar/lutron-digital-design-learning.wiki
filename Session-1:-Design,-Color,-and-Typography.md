@@ -56,7 +56,7 @@ Lecture:
 
     * Contrast as first principle
 
-    * "Dark mode" and other device-level considerations
+    * "Dark mode," "Night shift," and other device-level considerations
 
 
 ## Typography (fixed to fluid)
