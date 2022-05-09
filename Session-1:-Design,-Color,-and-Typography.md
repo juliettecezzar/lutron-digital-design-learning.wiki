@@ -33,25 +33,57 @@ Lecture:
 _Objective: Understand how color is thought about and handled differently in digital design_
 
 * Why we pick certain colors
+
     * Color is relative "There is no such thing as color, only the interaction of color" (Albers)
+
     * Understanding color relationships
+
     * Color identification, transparency
+
     * The associative nature of color
 
 * Color models
-    * CMYK, RGB, HEX, HSB/HSL
-    * Color in CSS, Sketch, Figma
-    * Color process
 
-* Choosing primary, secondary, tertiary colors
-* Black and white
-* Accessibility is good for everyone
+    * CMYK, RGB, HEX, HSB/HSL
+
+    * Color in CSS, Sketch, Figma
+
+    * Color in design systems, tokens
+
+* Color and accessibility / user control
+
+    * Contrast as first principle
+
+    * "Dark mode" and other device-level considerations
+
 
 ## Typography (fixed to fluid)
 ### Why the form of type matters, why spacing matters
-## Designing across web and mobile
-### Using prototyping software and design systems, scale considerations 
-## Designing for social media
-Considerations and methods for designing graphics across multiple platforms 
-## Email design and copy
-### Specific considerations for email in relationship to other forms
+_Objective: Understand how much typography matters in context, what you can and can't control in digital design_
+
+* Why typography matters more than anything else, why are we spending so much time on it
+
+    * Form of type: Holding your own under the stress of different form factors
+
+    * Identity: What am I even looking at
+
+    * Brief history of type on the web
+
+    * Type limitations and considerations of email, mobile web
+
+* The space of type: Typesetting and usability
+
+    * Proximity and hierarchy in digital design
+
+    * Mobile and email specific considerations
+
+    * Flow to different form factors
+
+    * Understanding things proportionally rather than in absolute terms
+
+    * What is an em, how does this all get coded
+
+    * Typesetting and accessibility
+
+    * Typesetting and design systems
+
