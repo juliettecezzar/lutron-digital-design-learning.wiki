@@ -6,3 +6,6 @@ We will have some sessions together in the next few months where we will explore
 
 We will be focused on design rather than marketing or strategy, not because those topics are not important, but because they have already been covered in a separate training. We will talk, however, about how design increasingly works _with_ marketing, copywriting, and engineering to create a welcoming and informative world for the wide variety of people who interact with the company and its products.
 
+[Session 1: Design, Color, Typography](https://github.com/juliettecezzar/lutron-digital-design-learning/wiki/Session-1:-Design,-Color,-Typography,-Image)
+[Session 2: The digital image, UX, Accessibility](https://github.com/juliettecezzar/lutron-digital-design-learning/wiki/Session-2:-The-digital-image,-UX,-Accessibility)
+[Session 3: Brand systems and process](https://github.com/juliettecezzar/lutron-digital-design-learning/wiki/Session-3:-Brand-systems-and-process)
