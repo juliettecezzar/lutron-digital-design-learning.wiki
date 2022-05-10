@@ -28,7 +28,7 @@ Lecture:
 
     * Who is responsible for the design, and what is being decided?
 
-## Colors
+## Color in the digital space
 ### A new world of color
 _Objective: Understand how color is thought about and handled differently in digital design_
 
