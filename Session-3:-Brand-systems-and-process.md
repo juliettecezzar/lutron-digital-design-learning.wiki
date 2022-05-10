@@ -1,80 +1,70 @@
-## The Digital Image
-### Thinking about images in digital spaces
-_Objective: Understanding image pressures and considerations in digital design_
+## Brand system
+### Thinking about branding and design systems
+_Objective: Understanding the history and contemporary context of design systems_
 
 Lecture:
 
-* What is an image in the digital space? What is its context?
+* What is a brand?
 
-    * The role of the image in digital communication
+    * What is the difference between a logo and a brand?
 
-    * Understanding how images communicate belonging, invite engagement
+    * What are the external constraints on brand? Why does anyone change a "timeless" brand?
 
-* What is a digital image?
+* What is a design system? What is the history?
 
-    * Raster images, moving gifs, mov files
+    * Case studies of brand manuals, why they came about
 
-    * What is the "weight" of an image, why does this matter
+    * The basic building blocks of a design system that spans print and digital
 
-    * What is alt text, when are images substituted with text
+* Contemporary design systems
+
+    * Case studies
+
+    * Tools and software
+
+    * How does a team create and maintain these systems?
+
+* Internal differentiation
+
+    * How do you maintain continuity why expressing different personalities of sub-brands?
+
+    * How do you maintain continuity while reaching different audiences?
+
+    * International considerations
 
 
-* How are digital images made?
 
-    * Art direction: image and audience
-
-    * Different design scales and outputs: form follows tools, form follows hardware
-
-    * Type in or on images, what scale has to do with this
-
-
-
-## UX
-### What is user experience
-_Objective: Understand how user experience informs web and print design_
+## Design process
+### Contemporary processes for creating design using shared systems and protocols
+_Objective: Understand contemporary methods for streamlining design processes_
 
 
 Lecture:
 
-* What is user experience?
+* What was the pre-digital design process? How did it change?
 
-    * How the term has changed over time, why it has always been there in print design
+    * Approvals, the manila folder and its advantages
 
-    * How it has changed: user research, user testing, iteration
+    * The impact of email and digital calendars
 
-    * Anticipating and responding to user concerns
+    * Brook's law
 
-    * Why ego gets in the way of good UX
+    * Infinite design
 
-* What are users?
+* What are some methods and tools in use today?
 
-    * Research on what users know
+    * From software development: DevOps, Agile, Scrum, Lean
 
-    * Which users you want to reach
+    * How these do and don't work with design and marketing
 
-    * Why edge cases matter to the design process
+    * Looking at/thinking about extending Marketing Cloud and Workfront 
+
+    * Some other tools worth looking at that might help down the line (Figma, Storybook)
+
+* Conclusion, thinking about the visibility of those systems in the work out there, case studies, why that matters
 
 
 
-## Accessibility (fixed to fluid)
-### Why accessibility matters
-_Objective: Understand accessibility principles and process_
 
-Lecture:
 
-* What is accessibility?
-
-    * Accessibility brief history and legislation
-
-    * Matters more and more each year
-
-    * Accessible for the impaired = a better experience for non-impaired
-
-* Practicing accessible design
-
-    * On the web, both design and development
-
-    * In email
-
-    * In social media
 
