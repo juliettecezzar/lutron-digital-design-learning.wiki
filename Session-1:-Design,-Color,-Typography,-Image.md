@@ -1,4 +1,4 @@
-## Digital Design
+## What is Digital Design?
 ### Introduction, laying out questions on principles and process
 _Objective: Understand the scope of the digital design training_
 
