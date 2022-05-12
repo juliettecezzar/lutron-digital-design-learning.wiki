@@ -28,6 +28,13 @@ Lecture:
 
     * Who is responsible for the design, and what is being decided?
 
+## Further reading / resources
+*    [Introduction to *Are We Human?*](https://drive.google.com/open?id=19T09y4uaxChSGDamMsuSCSncvG-6r1hX) by Beatriz Colomina and Mark Wigley
+*    [Key takeaways from NEA's 2017 "Future of Design" and my notes*](https://www.linkedin.com/pulse/key-takeaways-from-neas-2017-future-design-my-notes-jacob-rogelberg/) by Jacob Rogelberg
+*    [Maciej Ceglowski, Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
+* [Embracing open design in 2019](https://www.goabstract.com/blog/embracing-open-design-in-2019/)
+
+
 ## Color in the digital space
 ### A new world of color
 _Objective: Understand how color is thought about and handled differently in digital design_
@@ -58,6 +65,16 @@ Lecture:
 
     * "Dark mode," "Night shift," and other device-level considerations
 
+## Color tools and resources
+* [Itten Color contrasts](http://www.utdallas.edu/~melacy/pages/2D_Design/Itten_ColorContrasts/IttenColorContrasts.html)
+* [US Web Design System: Color](https://v2.designsystem.digital.gov/design-tokens/color/overview/)
+* [US Web Design System: Color tokens](https://v2.designsystem.digital.gov/design-tokens/color/system-tokens/)
+* [Meyer color blender](https://meyerweb.com/eric/tools/color-blend/#:::hex)
+* [Brand colors](https://www.brandcolors.net/)
+* [Accessibility checker](https://webaim.org/resources/contrastchecker/)
+* [Material Design: Color](https://www.figma.com/community/plugin/1034969338659738588/Material-Theme-Builder#:~:text=Material%20Design's%20Dynamic%20color%20brings,from%20a%20user's%20device%20wallpaper.&text=Build%20a%20custom%20Material%20Theme,and%20export%20it%20to%20code.)
+* [Material Theme Builder for Figma](https://www.figma.com/community/plugin/1034969338659738588/Material-Theme-Builder#:~:text=Material%20Design's%20Dynamic%20color%20brings,from%20a%20user's%20device%20wallpaper.&text=Build%20a%20custom%20Material%20Theme,and%20export%20it%20to%20code.)
+* [Material Design 3 color system](https://m3.material.io/styles/color/the-color-system/tokens)
 
 ## Typography (fixed to fluid)
 ### Why the form of type matters, why spacing matters
@@ -90,6 +107,43 @@ Lecture:
     * Typesetting and accessibility
 
     * Typesetting and design systems
+
+
+## Type Resources
+
+
+### Font collections:
+
+* [Typewolf](https://www.typewolf.com/)
+* [Fonts in Use](https://fontsinuse.com/)
+* [Fontstand](https://fontstand.com/)
+* [Typekit](https://typekit.com/)
+* [Google Fonts](https://fonts.google.com/)
+
+### 🔥🔥Font foundries:
+
+* [Klim Type Foundry](https://klim.co.nz/)
+* [Commercial Type](https://commercialtype.com/)
+* [LineTo](https://lineto.com/)
+* [Frere Jones Type](https://frerejones.com/)
+* [Grilli Type](https://www.grillitype.com/)
+* [Colophon](https://www.colophon-foundry.org/)
+
+### Font tools:
+
+* [What the font mobile](http://www.myfonts.com/WhatTheFont/mobile/)
+* [What the font desktop](https://www.myfonts.com/WhatTheFont/)
+* [WhatFont Chrome plugin](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?hl=en)
+* [Typecast](http://typecast.com/)
+* [Tinytype](http://jordanm.co.uk/tinytype/)
+
+
+### Tool-specific tools:
+* [Working with fonts in Figma](https://help.figma.com/article/250-working-with-fonts)
+* [Custom fonts in Figma](https://help.figma.com/text/using-local-fonts)
+
+
+
 
 
 
