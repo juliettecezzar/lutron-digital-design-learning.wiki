@@ -6,6 +6,8 @@ Figma also has [a written version](https://help.figma.com/hc/en-us/categories/64
 
 Then go through these tutorials, that get into [components and systems in more detail](https://www.youtube.com/playlist?list=PLXDU_eVOJTx5LSjOmeBYMuvaa4UayfMe4). 
 
+[This one on variants](https://www.youtube.com/watch?v=y29Xwt9dET0) is key.
+
 Then watch [What's new in autolayout 2022](https://www.youtube.com/watch?v=floQKLsWAy4). 
 
 All tutorials from Figma are [here](https://www.youtube.com/c/Figmadesign). The Config 2022 videos are great, especially the one on writing.
