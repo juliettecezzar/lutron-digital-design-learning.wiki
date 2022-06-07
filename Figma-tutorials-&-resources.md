@@ -10,6 +10,9 @@ Then watch [What's new in autolayout 2022](https://www.youtube.com/watch?v=floQK
 
 All tutorials from Figma are [here](https://www.youtube.com/c/Figmadesign). The Config 2022 videos are great, especially the one on writing.
 
+[Auto layout playground](https://www.figma.com/community/file/784448220678228461)
+
+[Variants playground](https://www.figma.com/community/file/903303571898472063)
 
 
 
