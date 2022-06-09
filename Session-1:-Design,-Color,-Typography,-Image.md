@@ -1,4 +1,4 @@
-## What is Digital Design? [slides](https://docs.google.com/presentation/d/1QvrSLVp3I89ZV9wJMtkzYyIUICIhyRiF66IsVaqXimc/edit#slide=id.g129cdf481d0_0_0)
+## What is Digital Design? [slides](https://drive.google.com/file/d/1nQ_BgstRyCx1Scw0XSR-rj8VScm-YyXp/view?usp=sharing)
 ### Introduction, laying out questions on principles and process
 _Objective: Understand the scope of the digital design training_
 
@@ -35,7 +35,7 @@ Lecture:
 * [Embracing open design in 2019](https://www.goabstract.com/blog/embracing-open-design-in-2019/)
 
 
-## Color in the digital space [slides](https://docs.google.com/presentation/d/1jNH1aTeeNwm7YtYPMM6OyBuu_6Nb5VFJKTjBCIbKczU/edit?usp=sharing)
+## Color in the digital space [slides](https://drive.google.com/file/d/1ca3SK0yeNfS2QonoR3U5260i9biBXyrg/view?usp=sharing)
 ### A new world of color
 _Objective: Understand how color is thought about and handled differently in digital design_
 
@@ -76,7 +76,7 @@ Lecture:
 * [Material Theme Builder for Figma](https://www.figma.com/community/plugin/1034969338659738588/Material-Theme-Builder#:~:text=Material%20Design's%20Dynamic%20color%20brings,from%20a%20user's%20device%20wallpaper.&text=Build%20a%20custom%20Material%20Theme,and%20export%20it%20to%20code.)
 * [Material Design 3 color system](https://m3.material.io/styles/color/the-color-system/tokens)
 
-## Typography (fixed to fluid) [slides](https://docs.google.com/presentation/d/1Baooi625Ka_3DrhIGQX4swPQnr8o4o3gUwFvw0ZlTSY/edit?usp=sharing)
+## Typography (fixed to fluid) [slides](https://drive.google.com/file/d/1MdnbBoaq7mYuJPUOKot2AkAbWeOnRu5N/view?usp=sharing)
 ### Why the form of type matters, why spacing matters
 _Objective: Understand how much typography matters in context, what you can and can't control in digital design_
 
