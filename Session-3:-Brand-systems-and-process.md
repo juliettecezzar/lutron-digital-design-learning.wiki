@@ -1,4 +1,4 @@
-## Brand system
+## Brand systems
 ### Thinking about branding and design systems
 _Objective: Understanding the history and contemporary context of design systems_
 
