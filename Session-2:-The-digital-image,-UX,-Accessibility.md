@@ -1,4 +1,4 @@
-## The Digital Image
+## The Digital Image [slides](https://drive.google.com/file/d/1K9AQVT9pma5OYCzJkgrcS7Dwdver4Y3B/view?usp=sharing)
 ### Thinking about images in digital spaces
 _Objective: Understanding image pressures and considerations in digital design_
 
@@ -34,7 +34,7 @@ Lecture:
 * [tinypng, another tool](https://tinypng.com/), also has a [CDN](https://tinify.com/cdn)
 * [A guide to CDNs / Content Delivery Networks](https://firstsiteguide.com/cdn-guide/)
 
-## UX
+## UX [slides](https://drive.google.com/file/d/1I4p70obMRUKGuCKvh4EIcPPWp9PwmPbv/view?usp=sharing)
 ### What is user experience
 _Objective: Understand how user experience informs web and print design_
 
@@ -70,7 +70,7 @@ Lecture:
 * [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/) from Nielsen Norman
 * [Rapid Usability Testing for Designers](https://uxdesign.cc/rapid-usability-testing-for-designers-b429a9b1e2c)
 
-## Accessibility (fixed to fluid)
+## Accessibility [slides](https://drive.google.com/file/d/17pRJn8RdR9MRZ1x5LClDB0PHqwr9RVzN/view?usp=sharing)
 ### Why accessibility matters
 _Objective: Understand accessibility principles and process_
 
