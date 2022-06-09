@@ -34,6 +34,9 @@ Lecture:
 * [tinypng, another tool](https://tinypng.com/), also has a [CDN](https://tinify.com/cdn)
 * [A guide to CDNs / Content Delivery Networks](https://firstsiteguide.com/cdn-guide/)
 
+
+***
+
 ## UX [slides](https://drive.google.com/file/d/1I4p70obMRUKGuCKvh4EIcPPWp9PwmPbv/view?usp=sharing)
 ### What is user experience
 _Objective: Understand how user experience informs web and print design_
@@ -69,6 +72,9 @@ Lecture:
 * [How United onboards users](https://www.useronboard.com/how-united-onboards-new-users/)
 * [Usability Testing 101](https://www.nngroup.com/articles/usability-testing-101/) from Nielsen Norman
 * [Rapid Usability Testing for Designers](https://uxdesign.cc/rapid-usability-testing-for-designers-b429a9b1e2c)
+
+
+***
 
 ## Accessibility [slides](https://drive.google.com/file/d/17pRJn8RdR9MRZ1x5LClDB0PHqwr9RVzN/view?usp=sharing)
 ### Why accessibility matters
