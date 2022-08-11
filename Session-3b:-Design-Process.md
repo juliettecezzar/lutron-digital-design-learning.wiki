@@ -32,5 +32,6 @@ Lecture:
 * [18F address to Michigan State Appropriations Committee](https://www.youtube.com/watch?v=g-h6CtSwk30)
 * ["Why is it taking three years to display the customer's birthday?"](https://www.youtube.com/watch?v=y8OnoxKotPQ)
 * [Redesigning the Design Department / McKinsey](https://www.mckinsey.com/business-functions/mckinsey-design/our-insights/redesigning-the-design-department)
+* [Agile Marketing: A Step-by-step guide / McKinsey](https://www.mckinsey.com/business-functions/growth-marketing-and-sales/our-insights/agile-marketing-a-step-by-step-guide)
 
 
