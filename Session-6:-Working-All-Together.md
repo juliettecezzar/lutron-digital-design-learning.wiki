@@ -44,10 +44,11 @@ Lecture:
 
 Links:
 
-[Style Guide Guide]()
-[patternlab.io](https://demo.patternlab.io/)
-[Design Systems at Scale](https://www.youtube.com/watch?v=-5h05poX9CA)
-[Remote Design Critiques](https://www.youtube.com/watch?v=MgM7Lad8TNw&list=PLXDU_eVOJTx4b06OGKg6XqnK66skErN8i&index=41)
-[How Figma Ships Product](https://www.youtube.com/watch?v=rz_rVXCK2rA)
+* [Style Guide Guide](https://bradfrost.github.io/style-guide-guide/)
+* [Style Guide Examples](http://styleguides.io/)
+* [patternlab.io](https://demo.patternlab.io/)
+* [Design Systems at Scale](https://www.youtube.com/watch?v=-5h05poX9CA)
+* [Remote Design Critiques](https://www.youtube.com/watch?v=MgM7Lad8TNw&list=PLXDU_eVOJTx4b06OGKg6XqnK66skErN8i&index=41)
+* [How Figma Ships Product](https://www.youtube.com/watch?v=rz_rVXCK2rA)
 
-[Why is so much of Design School a Waste of Time?](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
+* [Why is so much of Design School a Waste of Time?](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
