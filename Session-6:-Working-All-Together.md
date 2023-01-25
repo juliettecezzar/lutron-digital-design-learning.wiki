@@ -8,7 +8,7 @@ Lecture:
 
     * Business, Design, Development: What are their goals/concerns
 
-    * Reviewing the waterfall (Business -> Design -> Development), why it doesn't work
+    * Reviewing the waterfall (Business -> Design -> Development), [why it doesn't work](https://www.youtube.com/watch?v=-xN5KeRixkA&t=2716s)
 
     * Reviewing the agile process and design's place in it
 
@@ -38,6 +38,16 @@ Lecture:
 
 * How to give useful feedback
 
-* How to receive useful feedback
+* [How to receive useful feedback](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
 
 * Closing exercise
+
+Links:
+
+[Style Guide Guide]()
+[patternlab.io](https://demo.patternlab.io/)
+[Design Systems at Scale](https://www.youtube.com/watch?v=-5h05poX9CA)
+[Remote Design Critiques](https://www.youtube.com/watch?v=MgM7Lad8TNw&list=PLXDU_eVOJTx4b06OGKg6XqnK66skErN8i&index=41)
+[How Figma Ships Product](https://www.youtube.com/watch?v=rz_rVXCK2rA)
+
+[Why is so much of Design School a Waste of Time?](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
